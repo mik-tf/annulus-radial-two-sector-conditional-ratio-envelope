@@ -1,0 +1,6 @@
+import AnnulusTwoSector
+
+#print axioms AnnulusTwoSector.sectorRatio_mono
+#print axioms AnnulusTwoSector.fixedGround_outerWall
+#print axioms AnnulusTwoSector.freeRatio_strictMono
+#print axioms AnnulusTwoSector.annulus_ratio_chain

@@ -1,0 +1,31 @@
+{
+  "title": "Two-Sector Conditional Fixed-Ground Envelope and Universal Ratio Bound for the Two-Dimensional Dirichlet Annulus with Radial Nonnegative Potentials",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/annulus-radial-two-sector-conditional-ratio-envelope",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Fix an inner radius r in (0, 1) and let V &gt;= 0 be any bounded measurable radial potential on the planar Dirichlet annulus A_r = {x in R^2 : r &lt; |x| &lt; 1}. For each angular momentum sector j &gt;= 0 and outer radius b in (r, 1], let L_j(V; b) be the first radial Dirichlet eigenvalue on (r, b), with L_j(V) = L_j(V; 1). We prove that for every pair of angular sectors 0 &lt;= n &lt; m and the unique outer radius b in (r, 1] matching L_n(0; b) = L_n(V), the conditional envelope L_m(V) &lt;= L_m(0; b) holds strictly whenever V is not zero almost everywhere, and is sharp at every prescribed ground level via concentrating outer step barriers. Combining this with the Rellich boundary identity and the Hadamard derivative proves that L_m(0; b)/L_n(0; b) is strictly increasing in b, establishing the universal full-annulus ratio bound L_m(V)/L_n(V) &lt;= L_m(0)/L_n(0) with equality if and only if V = 0 almost everywhere. We further prove that the true excited-to-ground ratio lambda_2(V)/lambda_1(V) satisfies lambda_2(V)/lambda_1(V) &lt;= L_1(0)/L_0(0) even when an interior radial barrier drives the second radial j = 0 mode below L_1(V), and that radiality is essential: non-radial barriers outside an interior disk approach the Ashbaugh-Benguria disk ratio (j_{1,1}/j_{0,1})^2, strictly exceeding L_1(0)/L_0(0) for every r in (0, 1).</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Dirichlet Laplacian",
+    "annulus eigenvalues",
+    "eigenvalue ratios",
+    "radial potentials",
+    "Sturm-Liouville comparison",
+    "Rellich identity"
+  ],
+  "language": "eng"
+}

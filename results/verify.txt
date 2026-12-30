@@ -1,0 +1,56 @@
+=== VERIFY: 2D DIRICHLET ANNULUS TWO-SECTOR ENVELOPE & RATIO BOUND ===
+
+1. 50-digit C99 rational benchmark (r = 1/2, b = 3/4 and b = 1):
+  b=0.75: L0=157.2633986455999800671, L1=159.8642578135572795367, L1/L0=1.016538235790124633916
+  b=1.0: L0=39.01328849900285964276, L1=40.87245337866376426117, L1/L0=1.047654656943580211139
+  Verified all 4 Bessel eigenvalues lie strictly inside the C99 certified dyadic brackets.
+
+2. Rellich identity and free ratio strict monotonicity (r = 0.3, dps=50):
+  b=0.5: L1/L0=1.02613808729, L2/L0=1.10446100427, L2/L1=1.0763278529 | B1/B0=1.006009 > A1/A0=0.9927014
+  b=0.7: L1/L0=1.07043963169, L2/L0=1.2799925108, L2/L1=1.19576337881 | B1/B0=1.025021 > A1/A0=0.9660227
+  b=0.9: L1/L0=1.115741029, L2/L0=1.45530145505, L2/L1=1.30433623683 | B1/B0=1.050597 > A1/A0=0.9263804
+  b=1.0: L1/L0=1.13740126951, L2/L0=1.53696354387, L2/L1=1.35129402883 | B1/B0=1.064424 > A1/A0=0.9039266
+  max |B_j - A_j - 2 L_j| = 6.842e-48
+
+3. Conditional fixed-ground envelope across (n, m) and adversarial V >= 0 (r = 0.25):
+  inner_step  (0,1): b=0.89901 | Lm(V)= 25.093 < Lm(0;b)= 26.027 | ratio=1.11244 < env=1.15386 < free=1.17803
+  inner_step  (0,2): b=0.89901 | Lm(V)= 32.470 < Lm(0;b)= 36.043 | ratio=1.43949 < env=1.59789 < free=1.68549
+  inner_step  (1,2): b=0.91161 | Lm(V)= 32.470 < Lm(0;b)= 34.902 | ratio=1.29400 < env=1.39092 < free=1.43077
+  mid_bump    (0,1): b=0.73692 | Lm(V)= 43.244 < Lm(0;b)= 45.031 | ratio=1.06813 < env=1.11227 < free=1.17803
+  mid_bump    (0,2): b=0.73692 | Lm(V)= 50.789 < Lm(0;b)= 58.384 | ratio=1.25449 < env=1.44207 < free=1.68549
+  mid_bump    (1,2): b=0.74733 | Lm(V)= 50.789 < Lm(0;b)= 56.336 | ratio=1.17447 < env=1.30275 < free=1.43077
+  linear_up   (0,1): b=0.77615 | Lm(V)= 37.948 < Lm(0;b)= 38.827 | ratio=1.09723 < env=1.12263 < free=1.17803
+  linear_up   (0,2): b=0.77615 | Lm(V)= 47.506 < Lm(0;b)= 51.237 | ratio=1.37357 < env=1.48144 < free=1.68549
+  linear_up   (1,2): b=0.78249 | Lm(V)= 47.506 < Lm(0;b)= 50.215 | ratio=1.25186 < env=1.32325 < free=1.43077
+  oscillatory (0,1): b=0.70476 | Lm(V)= 49.508 < Lm(0;b)= 51.334 | ratio=1.06439 < env=1.10366 < free=1.17803
+  oscillatory (0,2): b=0.70476 | Lm(V)= 58.040 < Lm(0;b)= 65.540 | ratio=1.24784 < env=1.40908 < free=1.68549
+  oscillatory (1,2): b=0.71343 | Lm(V)= 58.040 < Lm(0;b)= 63.476 | ratio=1.17235 < env=1.28214 < free=1.43077
+  double_well (0,1): b=0.57177 | Lm(V)= 96.402 < Lm(0;b)=100.047 | ratio=1.02838 < env=1.06726 < free=1.17803
+  double_well (0,2): b=0.57177 | Lm(V)=100.729 < Lm(0;b)=118.817 | ratio=1.07453 < env=1.26749 < free=1.68549
+  double_well (1,2): b=0.57799 | Lm(V)=100.729 < Lm(0;b)=114.912 | ratio=1.04488 < env=1.19201 < free=1.43077
+  Verified u1/u0, z1/z0 strictly increasing and Green kernel u1*z1 - C*u0*z0 < 0 (0 violations).
+
+4. Outer-wall sharpness at r=0.25, b=0.65 (L1(0;b)=65.698731):
+  eps=0.080, M=    174.27: L1(wall)=65.601211, gap=0.097520
+  eps=0.040, M=    615.93: L1(wall)=65.687511, gap=0.011221
+  eps=0.020, M=   2620.11: L1(wall)=65.697587, gap=0.001144
+  eps=0.010, M=  12696.63: L1(wall)=65.698670, gap=0.000062
+
+5. Theorem 2: Free mode order L1(0) < lam_{0,2}(0) & interior-barrier mode crossing:
+  r=0.01: L0=7.845162678 < L1=14.69100108 < lam_{0,2}=36.13092711
+  r=0.1 : L0=10.98218981 < L1=15.53102078 < lam_{0,2}=47.0264011
+  r=0.25: L0=16.79102678 < L1=19.78030601 < lam_{0,2}=69.28520758
+  r=0.5 : L0=39.0132885 < L1=40.87245338 < lam_{0,2}=157.4239826
+  r=0.8 : L0=246.4299635 < L1=247.6705395 < lam_{0,2}=986.64854
+  Double-well crossing (r=0.25): lam_{0,2}=94.9666 < L1=96.4024 | lam2/lam1=1.01307 < L1/L0=1.02838 < free=1.17803
+
+6. Theorem 3: Disk ratio (j11/j01)^2 = 2.53873396708876 > L1(0)/L0(0):
+  r=0.001: Q(r) = 2.0831415201 < disk_ratio
+  r=0.01 : Q(r) = 1.87261904999 < disk_ratio
+  r=0.05 : Q(r) = 1.58691912872 < disk_ratio
+  r=0.25 : Q(r) = 1.17802837586 < disk_ratio
+  r=0.5  : Q(r) = 1.04765465694 < disk_ratio
+  r=0.8  : Q(r) = 1.00503419282 < disk_ratio
+  2D non-radial witness (r=0.25, M=2500): lam2/lam1=2.43783 > L1(0)/L0(0)=1.17803
+
+ALL VERIFY CHECKS PASSED

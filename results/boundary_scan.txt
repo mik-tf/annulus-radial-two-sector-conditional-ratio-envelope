@@ -1,0 +1,28 @@
+=== ADVERSARIAL BOUNDARY-HYPOTHESIS SCAN ===
+[B1] Disk limit r -> 0+: target (j11/j01)^2 = 2.53873396709
+  r=0.0001: L1(0)/L0(0)=2.19356795586 < disk_ratio (gap=0.345166)
+  r=0.001 : L1(0)/L0(0)=2.0831415201 < disk_ratio (gap=0.455592)
+  r=0.01  : L1(0)/L0(0)=1.87261904999 < disk_ratio (gap=0.666115)
+  r=0.1   : L1(0)/L0(0)=1.41420072389 < disk_ratio (gap=1.12453)
+  r=0.5   : L1(0)/L0(0)=1.04765465694 < disk_ratio (gap=1.49108)
+  r=0.9   : L1(0)/L0(0)=1.00112420904 < disk_ratio (gap=1.53761)
+  STATUS: PASS
+[B2] Thin-annulus limit r -> 1-: ratio -> 1+:
+  r=0.9  : L1(0)/L0(0)=1.00112420904 > 1
+  r=0.95 : L1(0)/L0(0)=1.00026654586 > 1
+  r=0.99 : L1(0)/L0(0)=1.00001023433 > 1
+  STATUS: PASS
+[B3] Negative-potential falsification (V=-35 on (0.25,0.45)): L1(V)/L0(V)=1.301238 > free=1.178030 (confirms V >= 0 essential)
+  STATUS: PASS
+[B4] Thin-layer perturbation scan at V = 0 (inner and outer edges):
+  inner_spike : L1/L0=1.178000 < free=1.178030
+  outer_spike : L1/L0=1.178023 < free=1.178030
+  STATUS: PASS
+[B5] Higher angular sector pairs (n, m) at r = 0.4 with V = 25*(1 - x):
+  (0,3): Lm(V)/Ln(V)=1.553405 < free=1.721075
+  (1,3): Lm(V)/Ln(V)=1.461563 < free=1.590765
+  (2,3): Lm(V)/Ln(V)=1.243447 < free=1.299021
+  STATUS: PASS
+[B6] Mode crossing boundary: lam_{0,2}=96.1930 < L1=97.6265, lam2/lam1=1.012965 < free=1.178030
+  STATUS: PASS
+ALL BOUNDARY SCANS PASSED

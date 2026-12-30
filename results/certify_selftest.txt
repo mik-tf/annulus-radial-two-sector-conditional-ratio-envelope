@@ -1,0 +1,1 @@
+SELFTEST SUMMARY: controls_passed=6/6 mutants_rejected=5/5

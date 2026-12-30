@@ -1,0 +1,72 @@
+=== LEAN 4 BUILD + AXIOMS + LEANCHALLENGE AUDIT ===
+Toolchain: leanprover/lean4:v4.36.0
+Platform: x86_64 Linux
+Challenge.lean SHA-256: d990103614ed78d8ddb65147a2af4d6d9ef382fb6c6463a245419e7a136a93bf
+--- lake build ---
+⚠ [5566/5570] Replayed AnnulusTwoSector.Comparison
+warning: AnnulusTwoSector/Comparison.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnnulusTwoSector/Comparison.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnnulusTwoSector/Comparison.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnnulusTwoSector/Comparison.lean:22:5: Variable name `h_end_m` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h_end_m
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: AnnulusTwoSector/Comparison.lean:257:26: Variable name `hr1` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr1
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [5567/5570] Ran AnnulusTwoSector.Comparison:irArts
+warning: AnnulusTwoSector/Comparison.lean: imports `Mathlib.Analysis.Calculus.Deriv.MeanValue` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnnulusTwoSector/Comparison.lean: imports `Mathlib.Analysis.Calculus.Deriv.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: AnnulusTwoSector/Comparison.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (5570 jobs).
+--- lake env lean AxiomsCheck.lean ---
+'AnnulusTwoSector.sectorRatio_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnnulusTwoSector.fixedGround_outerWall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnnulusTwoSector.freeRatio_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnnulusTwoSector.annulus_ratio_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- lake env leanchecker AnnulusTwoSector.Comparison ---
+leanchecker AnnulusTwoSector.Comparison: EXIT=0
+--- lean-challenge-check --json ---
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "d990103614ed78d8ddb65147a2af4d6d9ef382fb6c6463a245419e7a136a93bf",
+  "lines": 104,
+  "theorems": [
+    "AnnulusTwoSector.sectorRatio_mono",
+    "AnnulusTwoSector.fixedGround_outerWall",
+    "AnnulusTwoSector.freeRatio_strictMono",
+    "AnnulusTwoSector.annulus_ratio_chain"
+  ],
+  "modules": [
+    "AnnulusTwoSector"
+  ],
+  "axioms": {
+    "AnnulusTwoSector.sectorRatio_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AnnulusTwoSector.fixedGround_outerWall": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AnnulusTwoSector.freeRatio_strictMono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "AnnulusTwoSector.annulus_ratio_chain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,7 @@
+C99 Certifier Build & Parity Audit
+Compiler: gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Flags: -std=c99 -Wall -Wextra -Werror -pedantic -ffp-contract=off -frounding-math -fno-fast-math -mno-fma -fno-builtin
+FMA=0
+-O0 == -O2 (byte-identical SHA-256: 7ffdefd155090311709e4ec74e9635fd9472b78c0cb53f83c7d0432a82310c35)
+-O0 == UBSan+ASan (byte-identical SHA-256: 7ffdefd155090311709e4ec74e9635fd9472b78c0cb53f83c7d0432a82310c35)
+Selftest (-O0 and UBSan+ASan): SELFTEST SUMMARY: controls_passed=6/6 mutants_rejected=5/5
