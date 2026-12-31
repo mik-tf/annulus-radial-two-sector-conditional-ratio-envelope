@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25837378.svg)](https://doi.org/10.5281/zenodo.25837378)
+
+Archived at [doi:10.5281/zenodo.25837378](https://doi.org/10.5281/zenodo.25837378).
 
 Fix `0 < r < 1` and let `V >= 0` be any bounded measurable radial potential on the planar Dirichlet annulus `A_r = {x in R^2 : r < |x| < 1}`. Writing `L_j(V; b)` for the first radial Dirichlet eigenvalue in angular momentum sector `j >= 0` on `(r, b)` and `L_j(V) = L_j(V; 1)`, we prove a sharp conditional envelope between any two angular sectors `0 <= n < m` and a universal upper bound for the full annulus ratio `lambda_2(V) / lambda_1(V)`.
 
@@ -40,7 +44,7 @@ The Lean 4 proof library (`lean/AnnulusTwoSector/Comparison.lean`) builds cleanl
 
 ## Cite as
 
-Michaël Perreault, *Two-Sector Conditional Fixed-Ground Envelope and Universal Ratio Bound for the Two-Dimensional Dirichlet Annulus with Radial Nonnegative Potentials*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Two-Sector Conditional Fixed-Ground Envelope and Universal Ratio Bound for the Two-Dimensional Dirichlet Annulus with Radial Nonnegative Potentials*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

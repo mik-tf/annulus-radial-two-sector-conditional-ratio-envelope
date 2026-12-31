@@ -2,7 +2,7 @@
 title: "Ring Drums with Radial Weights: Why Two Vibrational Modes Always Respect the Empty Annulus Ratio"
 author: "Michaël Perreault"
 description: "A plain-English introduction to why adding any nonnegative radial weight to a ring-shaped drum can never raise its excited-to-ground frequency ratio above the unweighted ring."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Dirichlet Laplacian, vibrating annulus, eigenvalue ratios, radial potentials, mode crossings.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837378](https://doi.org/10.5281/zenodo.25837378). Preprint. CC BY 4.0.*
 
 # Ring drums and angular ripples {#sec.intro}
 

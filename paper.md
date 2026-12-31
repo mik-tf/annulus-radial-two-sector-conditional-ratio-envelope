@@ -2,7 +2,7 @@
 title: "Two-Sector Conditional Fixed-Ground Envelope and Universal Ratio Bound for the Two-Dimensional Dirichlet Annulus with Radial Nonnegative Potentials"
 description: "For any bounded nonnegative radial potential on a 2D Dirichlet annulus, we prove a sharp conditional two-sector eigenvalue envelope at matched ground energy, strict outer-radius monotonicity of free sector ratios, a universal excited-to-ground ratio bound across radial mode crossings, and sharp non-radial breaking toward the disk limit."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -31,7 +31,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 35P20, 34B24, 47A75 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25837378](https://doi.org/10.5281/zenodo.25837378). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -473,7 +473,7 @@ Two scope boundaries apply to these results. First, nonnegativity $V \ge 0$ a.e.
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/annulus-radial-two-sector-conditional-ratio-envelope; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/annulus-radial-two-sector-conditional-ratio-envelope (DOI: 10.5281/zenodo.25837378).
 
 The Lean 4 formalization (`lean/`), zero-libm C99 dyadic interval certifier (`code/certify_annulus.c`, `code/replay.sh`), pure-Python verification and boundary-scan scripts (`code/verify.py`, `code/boundary_scan.py`), figure generator (`code/make_figures.py`), and archived verification logs (`results/`) accompany this manuscript.
 
